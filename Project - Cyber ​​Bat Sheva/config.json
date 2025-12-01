@@ -1,0 +1,13 @@
+{
+    "hash_mode": "sha256",
+    "rate_limit": true,
+    "lockout": true,
+    "captcha": true,
+    "totp": true,
+    "pepper_env_var": "APP_PEPPER",
+    "seed_group": 535478569,
+    "max_attempts_per_minute": 100,
+    "user_lockout_threshold": 10,
+    "user_lockout_seconds": 60,
+    "captcha_threshold": 5
+}
