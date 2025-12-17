@@ -1,0 +1,212 @@
+Starting Password Spraying Attack
+Users count: 30
+Password list: wordlists/spray_common.txt
+----------------------------------------
+
+Trying password: 123456
+------------------------------
+[1] user01:123456
+[2] user02:123456
+[3] user03:123456
+[4] user04:123456
+[5] user05:123456
+[6] user06:123456
+[7] user07:123456
+[8] user08:123456
+[9] user09:123456
+[10] user10:123456
+[11] user11:123456
+[12] user12:123456
+[13] user13:123456
+[14] user14:123456
+[15] user15:123456
+[16] user16:123456
+[17] user17:123456
+[18] user18:123456
+[19] user19:123456
+[20] user20:123456
+[21] user21:123456
+[22] user22:123456
+[23] user23:123456
+[24] user24:123456
+[25] user25:123456
+[26] user26:123456
+[27] user27:123456
+[28] user28:123456
+[29] user29:123456
+[30] user30:123456
+
+Trying password: password
+------------------------------
+[31] user01:password
+[32] user02:password
+[33] user03:password
+[34] user04:password
+[35] user05:password
+[36] user06:password
+[37] user07:password
+[38] user08:password
+[39] user09:password
+[40] user10:password
+[41] user11:password
+[42] user12:password
+[43] user13:password
+[44] user14:password
+[45] user15:password
+[46] user16:password
+[47] user17:password
+[48] user18:password
+[49] user19:password
+[50] user20:password
+[51] user21:password
+[52] user22:password
+[53] user23:password
+[54] user24:password
+[55] user25:password
+[56] user26:password
+[57] user27:password
+[58] user28:password
+[59] user29:password
+[60] user30:password
+
+Trying password: 12345
+------------------------------
+[61] user01:12345
+[!] Password correct for user01, but TOTP blocked login.
+[62] user02:12345
+[63] user03:12345
+[64] user04:12345
+[65] user05:12345
+[66] user06:12345
+[67] user07:12345
+[68] user08:12345
+[69] user09:12345
+[70] user10:12345
+[71] user11:12345
+[72] user12:12345
+[73] user13:12345
+[74] user14:12345
+[75] user15:12345
+[76] user16:12345
+[77] user17:12345
+[78] user18:12345
+[79] user19:12345
+[80] user20:12345
+[81] user21:12345
+[82] user22:12345
+[83] user23:12345
+[84] user24:12345
+[85] user25:12345
+[86] user26:12345
+[87] user27:12345
+[88] user28:12345
+[89] user29:12345
+[90] user30:12345
+
+Trying password: qwerty
+------------------------------
+[91] user01:qwerty
+[92] user02:qwerty
+[93] user03:qwerty
+[+] SUCCESS: user03 compromised with password 'qwerty'
+[94] user04:qwerty
+[95] user05:qwerty
+[96] user06:qwerty
+[97] user07:qwerty
+[98] user08:qwerty
+[99] user09:qwerty
+[100] user10:qwerty
+[101] user11:qwerty
+[102] user12:qwerty
+[103] user13:qwerty
+[104] user14:qwerty
+[105] user15:qwerty
+[106] user16:qwerty
+[107] user17:qwerty
+[108] user18:qwerty
+[109] user19:qwerty
+[110] user20:qwerty
+[111] user21:qwerty
+[112] user22:qwerty
+[113] user23:qwerty
+[114] user24:qwerty
+[115] user25:qwerty
+[116] user26:qwerty
+[117] user27:qwerty
+[118] user28:qwerty
+[119] user29:qwerty
+[120] user30:qwerty
+
+Trying password: letmein
+------------------------------
+[121] user01:letmein
+[122] user02:letmein
+[123] user03:letmein
+[124] user04:letmein
+[125] user05:letmein
+[126] user06:letmein
+[127] user07:letmein
+[128] user08:letmein
+[129] user09:letmein
+[130] user10:letmein
+[131] user11:letmein
+[132] user12:letmein
+[133] user13:letmein
+[134] user14:letmein
+[135] user15:letmein
+[136] user16:letmein
+[137] user17:letmein
+[138] user18:letmein
+[139] user19:letmein
+[140] user20:letmein
+[141] user21:letmein
+[142] user22:letmein
+[143] user23:letmein
+[144] user24:letmein
+[145] user25:letmein
+[146] user26:letmein
+[147] user27:letmein
+[148] user28:letmein
+[149] user29:letmein
+[150] user30:letmein
+
+Trying password: admin
+------------------------------
+[151] user01:admin
+[152] user02:admin
+[153] user03:admin
+[154] user04:admin
+[155] user05:admin
+[156] user06:admin
+[157] user07:admin
+[158] user08:admin
+[159] user09:admin
+[160] user10:admin
+[161] user11:admin
+[162] user12:admin
+[163] user13:admin
+[164] user14:admin
+[165] user15:admin
+[166] user16:admin
+[167] user17:admin
+[168] user18:admin
+[169] user19:admin
+[170] user20:admin
+[171] user21:admin
+[172] user22:admin
+[173] user23:admin
+[174] user24:admin
+[175] user25:admin
+[176] user26:admin
+[177] user27:admin
+[178] user28:admin
+[179] user29:admin
+[180] user30:admin
+
+========================================
+Password spraying finished.
+Total attempts: 180
+Time elapsed: 180.00s
+
+Compromised accounts:
+ - user03: qwerty

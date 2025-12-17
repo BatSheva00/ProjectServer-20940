@@ -1,0 +1,8 @@
+{
+    "hash_mode": "sha256",
+    "use_pepper": true,
+    "rate_limit": false,
+    "rate_limit_mode": "none",
+    "lockout": false,
+    "seed_group": 535478569
+  }

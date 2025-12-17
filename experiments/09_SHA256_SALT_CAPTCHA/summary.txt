@@ -1,0 +1,14 @@
+{
+  "seed_group": 535478569,
+  "hash_mode": "sha256",
+  "use_pepper": false,
+  "rate_limit": false,
+  "lockout": false,
+  "captcha": true,
+  "captcha_threshold": 3,
+  "enable_totp": false
+}
+
+
+הגבלתי מראש לתוקף עד 1000 נסיונות
+ו-2 נותן טוקן (רק לצרכי הבדיקה)  ולכן מצליח.

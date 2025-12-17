@@ -1,0 +1,6 @@
+{"timestamp": "2025-12-16T08:21:36.528328Z", "username": "user01", "hash_mode": "bcrypt", "protection_flags": "", "result": false, "latency_ms": 261.8424892425537, "seed_group": 535478569}
+{"timestamp": "2025-12-16T08:21:36.811501Z", "username": "user01", "hash_mode": "bcrypt", "protection_flags": "", "result": false, "latency_ms": 276.3628959655762, "seed_group": 535478569}
+{"timestamp": "2025-12-16T08:21:37.090221Z", "username": "user01", "hash_mode": "bcrypt", "protection_flags": "", "result": false, "latency_ms": 273.7569808959961, "seed_group": 535478569}
+{"timestamp": "2025-12-16T08:21:37.384072Z", "username": "user01", "hash_mode": "bcrypt", "protection_flags": "", "result": false, "latency_ms": 288.22875022888184, "seed_group": 535478569}
+{"timestamp": "2025-12-16T08:21:37.679522Z", "username": "user01", "hash_mode": "bcrypt", "protection_flags": "", "result": false, "latency_ms": 289.7984981536865, "seed_group": 535478569}
+{"timestamp": "2025-12-16T08:21:37.960444Z", "username": "user01", "hash_mode": "bcrypt", "protection_flags": "", "result": true, "latency_ms": 275.9356498718262, "seed_group": 535478569}

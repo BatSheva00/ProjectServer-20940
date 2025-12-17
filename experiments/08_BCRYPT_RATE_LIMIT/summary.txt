@@ -1,0 +1,13 @@
+{
+    "seed_group": 535478569,  
+    "hash_mode": "bcrypt",  
+    "use_pepper": false, 
+    "rate_limit": true,
+    "rate_limit_mode": "per_user",
+    "max_attempts_per_minute": 5, --300  
+    "lockout": false,
+    "user_lockout_threshold": 10,
+    "captcha": false,
+    "captcha_threshold": 5,
+    "enable_totp": false
+  }

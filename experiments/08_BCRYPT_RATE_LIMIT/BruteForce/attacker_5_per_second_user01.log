@@ -1,0 +1,17 @@
+Starting brute force attack...
+Target user: user01
+Wordlist file: wordlists/PasswordsTOP100000.txt
+Max attempts: 1000
+----------------------------------------
+[1] Trying password: 123456
+[2] Trying password: password
+[3] Trying password: 12345678
+[4] Trying password: qwerty
+[5] Trying password: 123456789
+[6] Trying password: 12345
+========================================
+SUCCESS!
+Password found: 12345
+Attempts: 6
+Time elapsed: 1.48 seconds
+========================================

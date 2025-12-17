@@ -1,0 +1,6 @@
+{"timestamp": "2025-12-16T08:32:58.127109Z", "username": "user01", "hash_mode": "argon2", "protection_flags": "", "result": false, "latency_ms": 62.90030479431152, "seed_group": 535478569}
+{"timestamp": "2025-12-16T08:32:58.198426Z", "username": "user01", "hash_mode": "argon2", "protection_flags": "", "result": false, "latency_ms": 66.36428833007812, "seed_group": 535478569}
+{"timestamp": "2025-12-16T08:32:58.278275Z", "username": "user01", "hash_mode": "argon2", "protection_flags": "", "result": false, "latency_ms": 72.24535942077637, "seed_group": 535478569}
+{"timestamp": "2025-12-16T08:32:58.349893Z", "username": "user01", "hash_mode": "argon2", "protection_flags": "", "result": false, "latency_ms": 64.9564266204834, "seed_group": 535478569}
+{"timestamp": "2025-12-16T08:32:58.447263Z", "username": "user01", "hash_mode": "argon2", "protection_flags": "", "result": false, "latency_ms": 92.37480163574219, "seed_group": 535478569}
+{"timestamp": "2025-12-16T08:32:58.542073Z", "username": "user01", "hash_mode": "argon2", "protection_flags": "", "result": true, "latency_ms": 87.85343170166016, "seed_group": 535478569}

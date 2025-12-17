@@ -1,0 +1,12 @@
+Starting brute force attack...
+Target user: user15
+Wordlist file: wordlists/PasswordsTOP100000.txt
+Max attempts: 50000
+----------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Sbv\Desktop\ProjectCyber\u200b\u200bBatSheva\�������\attacker_bruteforce.py", line 111, in <module>
+    brute_force()
+  File "C:\Users\Sbv\Desktop\ProjectCyber\u200b\u200bBatSheva\�������\attacker_bruteforce.py", line 99, in brute_force
+    time.sleep(DELAY_SECONDS)
+KeyboardInterrupt
+^C

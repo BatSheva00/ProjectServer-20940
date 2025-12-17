@@ -1,0 +1,7 @@
+{"timestamp": "2025-12-16T21:09:41.199497Z", "username": "user01", "hash_mode": "sha256", "protection_flags": "", "result": false, "latency_ms": 0.0, "seed_group": 535478569}
+{"timestamp": "2025-12-16T21:09:41.211591Z", "username": "user01", "hash_mode": "sha256", "protection_flags": "", "result": false, "latency_ms": 1.0352134704589844, "seed_group": 535478569}
+{"timestamp": "2025-12-16T21:09:41.223696Z", "username": "user01", "hash_mode": "sha256", "protection_flags": "", "result": false, "latency_ms": 0.0, "seed_group": 535478569}
+{"timestamp": "2025-12-16T21:09:41.233495Z", "username": "user01", "hash_mode": "sha256", "protection_flags": "", "result": false, "latency_ms": 0.0, "seed_group": 535478569}
+{"timestamp": "2025-12-16T21:09:41.244816Z", "username": "user01", "hash_mode": "sha256", "protection_flags": "", "result": false, "latency_ms": 0.0, "seed_group": 535478569}
+{"timestamp": "2025-12-16T21:09:41.254558Z", "username": "user01", "hash_mode": "sha256", "protection_flags": "totp_required", "result": false, "latency_ms": 0.0, "seed_group": 535478569}
+{"timestamp": "2025-12-16T21:09:41.265521Z", "username": "user01", "hash_mode": "sha256", "protection_flags": "invalid_totp", "result": false, "latency_ms": 1.0273456573486328, "seed_group": 535478569}
