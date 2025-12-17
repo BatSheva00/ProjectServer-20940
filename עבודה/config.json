@@ -1,0 +1,9 @@
+{
+  "seed_group": 535478569,
+  "hash_mode": "sha256",
+  "use_pepper": false,
+  "rate_limit": false,
+  "lockout": false,
+  "captcha": false,
+  "enable_totp": true
+}
