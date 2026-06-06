@@ -1,7 +1,7 @@
 # ProjectServer-20940
 
 **Comparative Analysis of Password-Based Authentication Mechanisms**  
-קורס 20940 — אבטחת מידע | מכללת אפקה
+קורס 20940 - אבטחת המרחב המקוון | האוניברסיטה הפתוחה
 
 ---
 
@@ -9,7 +9,7 @@
 
 פרויקט מחקרי-מעשי שבו פיתחתי **שרת אימות ב-Flask** וביצעתי **10 ניסויים מבוקרים** להשוואת מנגנוני הגנה שונים מפני התקפות **Brute Force** ו-**Password Spraying**.
 
-המטרה: להבין בפועל — לא רק בתיאוריה — מה עובד ומה לא כשמגנים על מערכת אימות מבוססת סיסמה.
+המטרה: להבין בפועל - לא רק בתיאוריה - מה עובד ומה לא כשמגנים על מערכת אימות מבוססת סיסמה.
 
 ### מה בניתי
 
@@ -22,10 +22,10 @@
 
 ### מסקנות עיקריות
 
-1. **אלגוריתם גיבוב חזק לבדו** — לא מספיק נגד תקיפות אונליין
-2. **Rate Limit / Lockout** — יעילים רק בהגדרות נכונות; Password Spraying עוקף הגנות per-user
-3. **CAPTCHA** — עוצר אוטומציה ביעילות
-4. **TOTP (2FA)** — ההגנה החזקה ביותר: חוסם גם כשהסיסמה נחשפה
+1. **אלגוריתם גיבוב חזק לבדו** - לא מספיק נגד תקיפות אונליין
+2. **Rate Limit / Lockout** - יעילים רק בהגדרות נכונות; Password Spraying עוקף הגנות per-user
+3. **CAPTCHA** - עוצר אוטומציה ביעילות
+4. **TOTP (2FA)** - ההגנה החזקה ביותר: חוסם גם כשהסיסמה נחשפה
 5. **הגנה אפקטיבית = שילוב מנגנונים**
 
 ---
@@ -48,7 +48,7 @@ ProjectServer-20940/
 │   └── README.md            # מפת הניסויים ותוצאות
 │
 ├── docs/
-│   └── assignment.pdf       # מטלה תכנותית — קורס 20940
+│   └── assignment.pdf       # מטלה תכנותית - קורס 20940
 │
 └── requirements.txt
 ```
@@ -72,7 +72,7 @@ pip install -r requirements.txt
 
 ```bash
 cd server
-set APP_PEPPER=SomeSecretPepperValue   # Windows — נדרש כש-use_pepper: true
+set APP_PEPPER=SomeSecretPepperValue   # Windows - נדרש כש-use_pepper: true
 python main.py
 ```
 
@@ -113,7 +113,7 @@ python attacker_bruteforce.py
 
 | # | שם | מה נבדק |
 |---|-----|---------|
-| 01 | SHA256 + Salt | בסיס — ללא הגנות |
+| 01 | SHA256 + Salt | בסיס - ללא הגנות |
 | 02 | SHA256 + Salt + Pepper | השפעת Pepper על תקיפה אונליין |
 | 03 | bcrypt | גיבוב איטי |
 | 04 | Argon2 | גיבוב מודרני |
@@ -134,10 +134,10 @@ python attacker_bruteforce.py
 ![Flask](https://img.shields.io/badge/Flask-API-green)
 ![Security](https://img.shields.io/badge/Focus-Cybersecurity-red)
 
-- **Flask** — שרת HTTP
-- **bcrypt / Argon2** — גיבוב סיסמאות
-- **pyotp** — TOTP (2FA)
-- **requests** — סקריפטי תקיפה לבדיקה
+- **Flask** - שרת HTTP
+- **bcrypt / Argon2** - גיבוב סיסמאות
+- **pyotp** - TOTP (2FA)
+- **requests** - סקריפטי תקיפה לבדיקה
 
 ---
 
@@ -151,9 +151,9 @@ python attacker_bruteforce.py
 
 ## הערות חשובות
 
-- הפרויקט נועד **למטרות לימוד ומחקר** בלבד — לא לשימוש בפרודקשן
+- הפרויקט נועד **למטרות לימוד ומחקר** בלבד - לא לשימוש בפרודקשן
 - סיסמאות המשתמשים הן **סינתטיות** לצורך הניסוי
-- רשימות הסיסמאות מ-[SecLists](https://github.com/danielmiessler/SecLists) — לבדיקה מבוקרת בלבד
+- רשימות הסיסמאות מ-[SecLists](https://github.com/danielmiessler/SecLists) - לבדיקה מבוקרת בלבד
 
 ---
 
