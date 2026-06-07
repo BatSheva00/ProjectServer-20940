@@ -15,9 +15,12 @@ This project provides a practical analysis of how different security layers—ra
 
 ---
 
-## 🎥 Demo
-**Watch the project in action:**
-[Click here to watch the presentation/demo video](https://drive.google.com/drive/folders/1lyo7kn0VHuKe9BRAJ6-1qP8p7sCVlqGd?usp=drive_link)
+## 🎥 Project Demonstration
+You can watch the full presentation and technical breakdown in the project's video gallery:
+
+* **[Watch Project Walkthrough (Part 1 & 2)](https://drive.google.com/drive/folders/1lyo7kn0VHuKe9BRAJ6-1qP8p7sCVlqGd?usp=drive_link)**
+
+*The videos cover the entire project lifecycle, including the server architecture, code structure, and the analysis of the 10 security experiments performed.*
 
 ---
 
